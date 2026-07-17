@@ -1,0 +1,9 @@
+{
+  "name": "pi-thinking-emoji",
+  "version": "1.0.0",
+  "description": "Adds 🤔 emoji to pi's thinking label",
+  "keywords": ["pi-package"],
+  "pi": {
+    "extensions": ["./extensions"]
+  }
+}
